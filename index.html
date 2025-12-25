@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Visualizer - Sorting</title>
+    <meta name="description"
+        content="A premium DSA sorting visualizer featuring Bubble, Selection, Quick, and Merge sort algorithms with real-time speed control.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <h1>DSA Visualizer</h1>
+            </div>
+            <div class="controls">
+                <div class="control-group">
+                    <label for="algorithm">Algorithm</label>
+                    <select id="algorithm">
+                        <option value="bubble">Bubble Sort</option>
+                        <option value="selection">Selection Sort</option>
+                        <option value="quick">Quick Sort</option>
+                        <option value="merge">Merge Sort</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="speed">Speed</label>
+                    <input type="range" id="speed" min="1" max="100" value="50">
+                </div>
+
+                <div class="control-group">
+                    <label for="size">Size</label>
+                    <input type="range" id="size" min="10" max="100" value="50">
+                </div>
+
+                <div class="control-group flex-wide">
+                    <label for="custom-array">Custom Array (comma separated)</label>
+                    <div class="input-with-btn">
+                        <input type="text" id="custom-array" placeholder="e.g. 40, 10, 30, 20">
+                        <button id="apply-custom" class="btn-small">Apply</button>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button id="randomize" class="btn-secondary">Randomize</button>
+                    <button id="start" class="btn-primary">Start Sorting</button>
+                    <button id="reset" class="btn-outline">Reset</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="visualizer-container" class="visualizer-container">
+                <!-- Bars will be injected here -->
+            </div>
+        </main>
+
+        <section class="info-panel">
+            <div class="stat-card">
+                <span class="label">Comparisons</span>
+                <span id="comparisons" class="value">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">Swaps</span>
+                <span id="swaps" class="value">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="label">Time Complexity</span>
+                <span id="complexity" class="value">O(n²)</span>
+            </div>
+        </section>
+
+        <footer>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
